@@ -1,4 +1,4 @@
-import { Conta } from "./src/src/util/model/Conta";
+import { Conta } from "./Conta";
 
 export class ContaPoupanca extends Conta {
 
